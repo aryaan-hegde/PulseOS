@@ -9,11 +9,16 @@
 
 // LCD pins (breadboard). DC and CS must NOT be GP0/GP1: those are UART0
 // TX/RX, which carry the serial monitor through the debug probe.
+// #define LCD_CS 5
+// #define LCD_SCL 2   // SPI0 SCK
+// #define LCD_SDA 3   // SPI0 TX (MOSI)
+// #define LCD_DC 4
+// #define LCD_RST 12
 #define LCD_CS 5
-#define LCD_SCL 2   // SPI0 SCK
-#define LCD_SDA 3   // SPI0 TX (MOSI)
+#define LCD_SCL 6   // SPI0 SCK
+#define LCD_SDA 7   // SPI0 TX (MOSI)
 #define LCD_DC 4
-#define LCD_RST 12
+#define LCD_RST 16
 // Backlight (BL/LED pin). -1 = tied to 3.3 V (not controllable). Set it to a
 // GPIO number if you wire BL to the Pico, and the backlight will switch off
 // while the screen sleeps.

@@ -26,13 +26,17 @@
 // n is odd. So GP36/GP37 are I2C0 and GP6/GP7 are I2C1.
 
 // I2C0: MAX30101 heart rate + MCP7940N RTC on the PCB
-#define I2C_BUS0_SDA_PIN 36
-#define I2C_BUS0_SCL_PIN 37
+// #define I2C_BUS0_SDA_PIN 36
+// #define I2C_BUS0_SCL_PIN 37
+#define I2C_BUS0_SDA_PIN 44
+#define I2C_BUS0_SCL_PIN 45
 #define I2C_BUS0_BAUD_HZ 400000 // 400 kHz "fast mode", all parts support it
 
 // I2C1: BNO085 IMU on the PCB
-#define I2C_BUS1_SDA_PIN 6
-#define I2C_BUS1_SCL_PIN 7
+// #define I2C_BUS1_SDA_PIN 6
+// #define I2C_BUS1_SCL_PIN 7
+#define I2C_BUS1_SDA_PIN 22
+#define I2C_BUS1_SCL_PIN 23
 #define I2C_BUS1_BAUD_HZ 400000
 
 // Set up the pins and peripheral for one bus (i2c0 or i2c1). It is safe to
